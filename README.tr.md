@@ -15,20 +15,24 @@ kendi baz kompozisyonuna eşleniyor.
 ## Ne buldu
 
 **Yayımlanmış on sekiz matristen üçü kendi genomunun ötesine şanstan yüksek bir
-oranda taşınıyor**, onlar da bakteri ağacının onda biri ile yedide biri
-arasına. On sekiz matrisin tamamında ve 231 takımın tamamında kalibre edilmiş
-bar 4.158 matris–replikon çiftinin 232'sinde geçiliyor: %5,6, kurgu gereği
-beklenen %5'e karşı.
+oranda taşınıyor: IHF, Fur ve Fnr — üçü de *Escherichia coli*'den.** Onlar da
+bakteri ağacının onda biri ile yedide biri arasına: IHF 231 takımın 32'sinde,
+Fur 25'inde, Fnr 23'ünde. On sekiz matrisin tamamında ve 231 takımın tamamında
+kalibre edilmiş bar 4.158 matris–replikon çiftinin 232'sinde geçiliyor: %5,6,
+kurgu gereği beklenen %5'e karşı. Tek başarılı üçünün, koleksiyonun fazla
+temsil ettiği o tek genomdan gelmesi sonucun bir parçası, yan not değil.
 
 **On sekiz matrisin onu, kurulduğu genomda kendi şekline eşlenmiş rastgele bir
 matrisi geçiyor.** Diğer sekizi geçmiyor; yani onlar için genom-geneli bir
 promotör taraması kendi evinde bile yorumlanabilir değil.
 
-**Böyle bir taramayı skorlamanın alışılmış yolunun hiç gücü yok.** Bir genomun
+**Bu iki sayının hiçbiri üçüncüsü olmadan bir şey ifade etmiyor: böyle bir
+taramayı skorlamanın alışılmış yolunun hiç gücü yok.** Bir genomun
 promotörleri üzerinden alınan eğri altı alan, bölgelerin kesinlikle var olduğu
 üç genomda 0,521 okuyor — başka her yerde okuduğunun aynısı. Bir faktör dört
 bin genin onlarcasını düzenler, dolayısıyla hepsinin ortalaması bölge taşıyan o
-birkaçını göremez.
+birkaçını göremez. Yukarıdaki her şey bunun yerine üst kuyrukta ölçüldü, aynı
+şekilden ve rastgele promotör dizisinden kurulmuş matrislere karşı.
 
 | | |
 | --- | --- |
@@ -38,6 +42,20 @@ birkaçını göremez.
 | Test çerçevesi | 231 replikon, takım başına bir, 46 filum, 92.846 promotör |
 | Evinde eşleşmiş rastgele matrisi geçen matris | 18'de 10 |
 | Yanlış-pozitif oranının üstünde transfer olan | 18'de 3 |
+
+### Bununla ne yapılmalı
+
+Yayımlanmış bir bakteriyel matrisle bir genom tarayacaksan, önce o genomun
+kendi promotörlerinden aynı genişlikte ve aynı sayıda bölgeyle birkaç matris
+kur ve yayımlanmış olanın onlardan iyi skorladığını doğrula. Buradaki
+on sekiz matrisin sekizi — hem de geldikleri organizmada — bu kontrolü
+geçemiyor. O kontrol `scripts/control_random_matrices.py`, dakikalar sürüyor.
+
+Tek başına alınmaya değer diğer parça `data/processed/verified_sites.csv`:
+yayımlanmış 1.525 bölgenin tamamı, her biri koordinatlarının gerçekte yazıldığı
+assembly sürümüne sabitlenmiş; gerçek koordinatları, genomdan okunan strand'i,
+gereken kayması ve flank kontrolünün sonucuyla. Bu koordinatlarla güncel bir
+assembly'yi tarıyorsan, uyuşmazlık o dosyada görünüyor.
 
 ## Yayımlanmış bölgeler ve onlarda yanlış olan şeyler
 

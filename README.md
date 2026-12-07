@@ -15,20 +15,25 @@ each test genome's own composition.
 ## What it found
 
 **Three of eighteen published matrices carry further than their own genome at a
-rate above chance**, and even those reach a tenth to a seventh of the
-bacterial tree. Across all 18 matrices and all 231 orders, the calibrated bar
-is cleared in 232 of 4,158 matrix–replicon pairs, 5.6 % against the 5 %
-expected by construction.
+rate above chance: IHF, Fur and Fnr, all three from *Escherichia coli*.** Even
+those reach a tenth to a seventh of the bacterial tree — IHF in 32 of 231
+orders, Fur in 25, Fnr in 23. Across all 18 matrices and all 231 orders the
+calibrated bar is cleared in 232 of 4,158 matrix–replicon pairs, 5.6 % against
+the 5 % expected by construction. That the only three come from the one genome
+this collection over-represents is part of the result, not an aside.
 
 **Ten of eighteen matrices beat a random matrix of their own shape in the
 genome they were built in.** The other eight do not, so for those a
 genome-wide promoter scan is not interpretable even at home.
 
-**The usual way of scoring such a scan has no power at all.** An area under the
-curve over a genome's promoters reads 0.521 in the three genomes where the
-sites are known to be present, which is what it reads everywhere else. A factor
-regulates tens of promoters out of four thousand genes, so an average over all
-of them cannot see the few that carry a site.
+**Neither of those numbers means anything without the third: the usual way of
+scoring such a scan has no power at all.** An area under the curve over a
+genome's promoters reads 0.521 in the three genomes where the sites are known
+to be present, which is what it reads everywhere else. A factor regulates tens
+of promoters out of four thousand genes, so an average over all of them cannot
+see the few that carry a site. Everything above is measured on the upper tail
+instead, against matrices of the same shape built from random promoter
+sequence.
 
 | | |
 | --- | --- |
@@ -38,6 +43,22 @@ of them cannot see the few that carry a site.
 | Test frame | 231 replicons, one per order, 46 phyla, 92,846 promoters |
 | Matrices that beat a shape-matched random matrix at home | 10 of 18 |
 | Matrices transferring above the false-positive rate | 3 of 18 |
+
+### What to do with this
+
+If you are about to scan a genome with a published bacterial matrix, first
+build a few matrices of the same width and the same number of sites out of that
+genome's own promoters, and check that the published one scores better than
+they do. Eight of the eighteen here fail that check in the organism they
+came from.
+`scripts/control_random_matrices.py` is that check and it takes minutes.
+
+`data/processed/verified_sites.csv` is the other piece worth taking on its own:
+all 1,525 published sites, each pinned to the assembly its coordinates were
+actually written against, with its real coordinates, the strand read off the
+genome, the offset needed and the outcome of the flank check. If you have been
+scanning with these coordinates against a current assembly, that file is where
+the mismatch shows up.
 
 ## The published sites, and what was wrong with them
 
