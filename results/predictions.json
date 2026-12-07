@@ -1,0 +1,142 @@
+{
+  "control": {
+    "genomes": 3,
+    "median_auc_shuffle": 0.52135,
+    "median_enrichment_shuffle": 1.7349999999999999,
+    "note": "the pre-registered AUC reads chance even where the sites are known to be present, so the tail is the primary statistic"
+  },
+  "P1": {
+    "tail vs shuffle": {
+      "matrices_positive": 12,
+      "matrices_tested": 18,
+      "threshold": 12,
+      "held": true,
+      "median_difference": 0.12275000000000003
+    },
+    "tail vs coding": {
+      "matrices_positive": 15,
+      "matrices_tested": 18,
+      "threshold": 12,
+      "held": true,
+      "median_difference": 0.4482499999999999
+    },
+    "AUC vs shuffle": {
+      "matrices_positive": 8,
+      "matrices_tested": 18,
+      "threshold": 12,
+      "held": false,
+      "median_difference": -0.002774999999999972
+    },
+    "AUC vs coding": {
+      "matrices_positive": 15,
+      "matrices_tested": 18,
+      "threshold": 12,
+      "held": true,
+      "median_difference": 0.00605
+    }
+  },
+  "P2": {
+    "tail vs shuffle": {
+      "spearman_ic": 0.2670820333063794,
+      "p_ic": 0.28398953027880836,
+      "spearman_sites": 0.7124367632688733,
+      "p_sites": 0.0009079021917318832,
+      "spearman_operons": 0.4492237627302642,
+      "p_operons": 0.06145776386860294,
+      "held": false
+    },
+    "tail vs coding": {
+      "spearman_ic": 0.03199174406604747,
+      "p_ic": 0.8997186782888819,
+      "spearman_sites": 0.21694226452167842,
+      "p_sites": 0.3872052740979741,
+      "spearman_operons": 0.07747938018631371,
+      "p_operons": 0.7599262372529024,
+      "held": false
+    },
+    "AUC vs shuffle": {
+      "spearman_ic": -0.14891448603212162,
+      "p_ic": 0.5553666297961469,
+      "spearman_sites": 0.8483441398567694,
+      "p_sites": 8.643275836397697e-06,
+      "spearman_operons": 0.6723606087089343,
+      "p_operons": 0.0022363113878791294,
+      "held": false
+    },
+    "AUC vs coding": {
+      "spearman_ic": 0.06195147960330745,
+      "p_ic": 0.8070741101364696,
+      "spearman_sites": 0.09198967636689602,
+      "p_sites": 0.7165811762731654,
+      "spearman_operons": -0.04961240972596638,
+      "p_operons": 0.8450046916590574,
+      "held": false
+    }
+  },
+  "P3": {
+    "tail vs shuffle": {
+      "spearman_at_vs_breadth": 0.5551546316442719,
+      "p": 0.01677629360676756,
+      "held": true,
+      "negative_gc_slopes": 7,
+      "matrices": 18,
+      "median_rho_gc": 0.09500507617574798
+    },
+    "tail vs coding": {
+      "spearman_at_vs_breadth": 0.8033041855228866,
+      "p": 5.9520618424334575e-05,
+      "held": true,
+      "negative_gc_slopes": 1,
+      "matrices": 18,
+      "median_rho_gc": 0.30024053790526045
+    },
+    "AUC vs shuffle": {
+      "spearman_at_vs_breadth": 0.2519402930751306,
+      "p": 0.3131926892047921,
+      "held": true,
+      "negative_gc_slopes": 12,
+      "matrices": 18,
+      "median_rho_gc": -0.11476067866899876
+    },
+    "AUC vs coding": {
+      "spearman_at_vs_breadth": 0.678719008264463,
+      "p": 0.0019557999876741424,
+      "held": true,
+      "negative_gc_slopes": 2,
+      "matrices": 18,
+      "median_rho_gc": 0.29339671370412546
+    }
+  },
+  "P4": {
+    "pair": [
+      "Fur (Escherichia)",
+      "Fur (Pseudomonas)"
+    ],
+    "orders": 231,
+    "tail vs shuffle": {
+      "spearman": 0.4768817079222657,
+      "p": 1.609685985629795e-14,
+      "held": false
+    },
+    "tail vs coding": {
+      "spearman": 0.6252038660384379,
+      "p": 1.866946397667314e-26,
+      "held": true
+    },
+    "AUC vs shuffle": {
+      "spearman": 0.7595842518249493,
+      "p": 1.1463322526744352e-44,
+      "held": true
+    },
+    "AUC vs coding": {
+      "spearman": 0.888242804754712,
+      "p": 2.5626047569341202e-79,
+      "held": true
+    }
+  },
+  "P5": {
+    "held": null,
+    "outcome": "untested",
+    "reason": "product strings do not separate factors even in Escherichia coli, where crp and soxS carry one identical product string; gene symbols are specific but absent for most genes outside model organisms, so absence tracks study effort; and the frame samples about 11 % of each replicon, so a factor's own gene usually falls outside it. See src/tfclade/orthologs.py."
+  }
+}

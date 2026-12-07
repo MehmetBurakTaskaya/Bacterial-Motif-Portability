@@ -116,3 +116,50 @@ def test_gc_fraction_ignores_ambiguous_bases():
     assert transfer.gc_fraction(["GCGC"]) == pytest.approx(1.0)
     assert transfer.gc_fraction(["ATAT"]) == pytest.approx(0.0)
     assert transfer.gc_fraction(["GCATNNNN"]) == pytest.approx(0.5)
+
+
+def test_tail_enrichment_is_one_when_nothing_is_planted():
+    """Chance is 1.0, and it has to be, or every enrichment is shifted."""
+    rng = np.random.default_rng(13)
+    observed = rng.normal(0, 1, 4000)
+    null = rng.normal(0, 1, 4000)
+    result = transfer.enrichment_at_tail(observed, null)
+    assert 0.7 < result["enrichment"] < 1.4
+    assert result["expected"] == pytest.approx(40.0)
+
+
+def test_tail_enrichment_sees_a_small_planted_subset():
+    """The property the area under the curve lacks.
+
+    Forty of four thousand promoters carry a real site.  An average over all
+    four thousand barely moves; the tail triples.
+    """
+    rng = np.random.default_rng(17)
+    observed = rng.normal(0, 1, 4000)
+    observed[:40] += 6.0
+    null = rng.normal(0, 1, 4000)
+    auc = transfer.enrichment_at_tail  # keep the import obvious
+    assert auc(observed, null)["enrichment"] > 2.0
+    from tfclade.specificity import probability_of_separation
+    assert probability_of_separation(observed, null) < 0.56
+
+
+def test_tail_enrichment_is_zero_when_every_promoter_is_below_the_threshold():
+    assert transfer.enrichment_at_tail(np.zeros(500),
+                                       np.arange(500.0))["enrichment"] == 0.0
+
+
+def test_tail_enrichment_handles_empty_input():
+    result = transfer.enrichment_at_tail(np.empty(0), np.arange(10.0))
+    assert np.isnan(result["enrichment"]) and result["hits"] == 0
+
+
+def test_the_bootstrap_interval_brackets_the_enrichment():
+    rng = np.random.default_rng(19)
+    observed = rng.normal(0, 1, 2000)
+    observed[:60] += 5.0
+    null = rng.normal(0, 1, 2000)
+    point = transfer.enrichment_at_tail(observed, null)["enrichment"]
+    low, high = transfer.bootstrap_enrichment(observed, null, draws=200, seed=2)
+    assert low <= point <= high
+    assert low > 1.0, "a planted subset must clear chance"

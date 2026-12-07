@@ -1,0 +1,19 @@
+matrix,factor,source,n_sites,n_operons,total_ic,motif_at,width,orders_tested,orders_enrich_shuffle,median_enrich_shuffle,orders_enrich_coding,median_enrich_coding,orders_sep_shuffle,median_sep_shuffle,orders_sep_coding,median_sep_coding
+Fnr (Escherichia),Fnr,Escherichia coli str. K-12 substr. MG1655,36,24,10.855,0.7085,14,231,28,1.6393,25,1.5244,125,0.5408,144,0.5538
+IHF (Escherichia),IHF,Escherichia coli str. K-12 substr. MG1655,85,68,11.166,0.7608,14,231,27,1.6204,90,2.9056,72,0.5161,216,0.6025
+Fur (Escherichia),Fur,Escherichia coli str. K-12 substr. MG1655,46,21,13.451,0.7374,19,231,26,1.3966,91,2.8571,40,0.5074,226,0.6198
+Crp (Escherichia),Crp,Escherichia coli str. K-12 substr. MG1655,206,155,9.274,0.6285,20,231,23,1.5106,43,1.9651,79,0.5217,170,0.5676
+Fur (Pseudomonas),Fur,Pseudomonas aeruginosa PAO1,30,27,19.8,0.7054,19,231,23,1.4599,113,3.6697,35,0.5012,226,0.6326
+LexA (Escherichia),LexA,Escherichia coli str. K-12 substr. MG1655,55,51,14.761,0.6339,16,231,22,1.6529,17,1.626,90,0.5263,151,0.5522
+DnaA (Escherichia),DnaA,Escherichia coli str. K-12 substr. MG1655,27,13,8.15,0.6528,9,231,15,1.2987,24,1.5766,40,0.5057,145,0.5499
+Spo0A (Bacillus),Spo0A,Bacillus subtilis subsp. subtilis str. 168,84,46,9.858,0.6529,12,231,14,1.2821,26,1.4963,57,0.5122,82,0.5288
+ArcA (Escherichia),ArcA,Escherichia coli str. K-12 substr. MG1655,51,28,8.534,0.7942,10,231,12,1.1792,100,3.4014,41,0.5017,219,0.6217
+SigB (Bacillus),SigB,Bacillus subtilis subsp. subtilis str. 168,45,45,6.566,0.6902,12,231,11,1.0989,68,2.2167,54,0.5084,190,0.5812
+Lrp (Escherichia),Lrp,Escherichia coli str. K-12 substr. MG1655,38,14,6.763,0.6758,14,231,10,1.1161,70,2.4324,60,0.5096,223,0.6172
+ArgR (Escherichia),ArgR,Escherichia coli str. K-12 substr. MG1655,24,9,11.804,0.7314,14,231,7,1.0695,78,2.6764,4,0.4819,220,0.6061
+MetJ (Escherichia),MetJ,Escherichia coli str. K-12 substr. MG1655,24,17,13.529,0.5375,16,231,7,0.8621,9,1.0989,6,0.4773,42,0.5169
+SoxS (Escherichia),SoxS,Escherichia coli str. K-12 substr. MG1655,26,25,9.386,0.6,20,231,7,1.105,55,2.3136,8,0.4832,181,0.5732
+CcpA (Bacillus),CcpA,Bacillus subtilis subsp. subtilis str. 168,33,28,8.763,0.5478,8,231,5,1.023,6,0.7389,54,0.5103,59,0.5002
+MarA (Escherichia),MarA,Escherichia coli str. K-12 substr. MG1655,25,20,9.513,0.6154,20,231,5,1.173,60,2.1378,6,0.4806,199,0.5882
+PvdS (Pseudomonas),PvdS,Pseudomonas aeruginosa PAO1,25,25,9.701,0.6902,9,231,4,0.5464,61,2.346,15,0.4721,221,0.6083
+GlpR (Escherichia),GlpR,Escherichia coli str. K-12 substr. MG1655,20,4,10.442,0.569,20,231,3,1.0204,18,1.4749,4,0.4696,122,0.5445

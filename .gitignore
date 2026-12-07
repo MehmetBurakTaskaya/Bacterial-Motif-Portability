@@ -5,3 +5,5 @@ __pycache__/
 data/raw/genomes/
 data/raw/slices/
 data/interim/
+logs/
+data/interim/frame_random/

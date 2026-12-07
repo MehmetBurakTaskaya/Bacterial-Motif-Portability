@@ -113,7 +113,10 @@ def main() -> None:
         payload = dict(order_taxid=int(taxid), accession=accession,
                        replicon_length=record["length"],
                        taxid=record.get("taxid"),
-                       lineage=lineages.get(taxid, {}),
+                       # frame_lineages.json is keyed by the species taxid of
+                       # the chosen replicon, not by the order taxid that keys
+                       # frame_chosen.json
+                       lineage=lineages.get(str(record.get("taxid")), {}),
                        upstream=PROMOTER_UPSTREAM,
                        downstream=PROMOTER_DOWNSTREAM,
                        windows=windows)

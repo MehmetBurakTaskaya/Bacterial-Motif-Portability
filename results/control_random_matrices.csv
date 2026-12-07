@@ -1,0 +1,19 @@
+matched_to,organism,accession,width,n_sites,replicates,median,p95,maximum
+PvdS,Pseudomonas aeruginosa PAO1,NC_002516.2,9,25,20,0.907,2.193,2.926
+IHF,Escherichia coli str. K-12 substr. MG1655,NC_000913.2,14,85,20,1.192,2.101,2.87
+SoxS,Escherichia coli str. K-12 substr. MG1655,NC_000913.2,20,26,20,1.181,1.978,2.176
+GlpR,Escherichia coli str. K-12 substr. MG1655,NC_000913.2,20,20,20,1.169,1.9,1.944
+Fur,Pseudomonas aeruginosa PAO1,NC_002516.2,19,30,20,1.373,1.891,2.011
+Spo0A,Bacillus subtilis subsp. subtilis str. 168,NC_000964.3,12,84,20,1.157,1.861,2.243
+Crp,Escherichia coli str. K-12 substr. MG1655,NC_000913.2,20,206,20,1.296,1.841,2.083
+Fur,Escherichia coli str. K-12 substr. MG1655,NC_000913.2,19,46,20,1.273,1.808,1.852
+SigB,Bacillus subtilis subsp. subtilis str. 168,NC_000964.3,12,45,20,1.287,1.752,1.841
+MarA,Escherichia coli str. K-12 substr. MG1655,NC_000913.2,20,25,20,1.285,1.741,1.829
+MetJ,Escherichia coli str. K-12 substr. MG1655,NC_000913.2,16,24,20,1.088,1.676,1.852
+Fnr,Escherichia coli str. K-12 substr. MG1655,NC_000913.2,14,36,20,0.891,1.668,1.69
+LexA,Escherichia coli str. K-12 substr. MG1655,NC_000913.2,16,55,20,1.076,1.578,1.644
+ArcA,Escherichia coli str. K-12 substr. MG1655,NC_000913.2,10,51,20,1.146,1.531,1.597
+Lrp,Escherichia coli str. K-12 substr. MG1655,NC_000913.2,14,38,20,0.972,1.484,1.968
+ArgR,Escherichia coli str. K-12 substr. MG1655,NC_000913.2,14,24,20,1.076,1.434,1.852
+DnaA,Escherichia coli str. K-12 substr. MG1655,NC_000913.2,9,27,20,0.787,1.409,1.782
+CcpA,Bacillus subtilis subsp. subtilis str. 168,NC_000964.3,8,33,20,0.153,0.921,2.715

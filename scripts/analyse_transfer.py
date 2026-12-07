@@ -118,6 +118,13 @@ def main() -> None:
             c_low, c_high = bootstrap_auc(s_prom, s_cod, BOOTSTRAP_DRAWS,
                                           np.random.default_rng(SEED + position))
 
+            tail_shuffle = transfer.enrichment_at_tail(s_prom, s_shuf)
+            e_low, e_high = transfer.bootstrap_enrichment(
+                s_prom, s_shuf, draws=BOOTSTRAP_DRAWS, seed=SEED + position)
+            tail_coding = transfer.enrichment_at_tail(s_prom, s_cod)
+            c_e_low, c_e_high = transfer.bootstrap_enrichment(
+                s_prom, s_cod, draws=BOOTSTRAP_DRAWS, seed=SEED + position)
+
             rows.append(dict(
                 factor=motif.factor, source=motif.organism,
                 source_accession=motif.accession,
@@ -144,6 +151,15 @@ def main() -> None:
                 coding_ci_low=round(c_low, 4), coding_ci_high=round(c_high, 4),
                 paired_win_shuffle=round(float((s_prom > s_shuf).mean()), 4),
                 paired_win_coding=round(float((s_prom > s_cod).mean()), 4),
+                enrich_shuffle=round(tail_shuffle["enrichment"], 4),
+                enrich_shuffle_ci_low=round(e_low, 4),
+                enrich_shuffle_ci_high=round(e_high, 4),
+                tail_hits_shuffle=tail_shuffle["hits"],
+                tail_expected=round(tail_shuffle["expected"], 2),
+                enrich_coding=round(tail_coding["enrichment"], 4),
+                enrich_coding_ci_low=round(c_e_low, 4),
+                enrich_coding_ci_high=round(c_e_high, 4),
+                tail_hits_coding=tail_coding["hits"],
             ))
         if position % 20 == 0 or position == len(files):
             print(f"[{position}/{len(files)}] {genome['accession']} "
@@ -152,6 +168,10 @@ def main() -> None:
     table = pd.DataFrame(rows)
     table["transfers_shuffle"] = table["shuffle_ci_low"] > 0.5
     table["transfers_coding"] = table["coding_ci_low"] > 0.5
+    # the statistic the conclusions rest on: the pre-registered area under the
+    # curve failed its positive control (see tfclade.transfer)
+    table["enriched_shuffle"] = table["enrich_shuffle_ci_low"] > 1.0
+    table["enriched_coding"] = table["enrich_coding_ci_low"] > 1.0
     table = table.sort_values(["factor", "source", "test_accession"],
                               kind="mergesort", ignore_index=True)
     OUT.parent.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,19 @@
+factor,organism,accession,n_sites,n_operons,total_ic,promoters,sites_as_fraction_of_promoters,sep_shuffle,sep_coding,enrichment_shuffle,tail_hits,tail_expected,enrichment_coding
+Crp,Escherichia coli str. K-12 substr. MG1655,NC_000913.2,206,155,9.274,4320,0.03588,0.534,0.6183,4.72,204,43.2,7.11
+Fur,Pseudomonas aeruginosa PAO1,NC_002516.2,30,27,19.8,5570,0.00485,0.5001,0.6813,3.03,169,55.7,8.76
+IHF,Escherichia coli str. K-12 substr. MG1655,NC_000913.2,85,68,11.166,4320,0.01574,0.5454,0.6265,2.8,121,43.2,3.29
+Fur,Escherichia coli str. K-12 substr. MG1655,NC_000913.2,46,21,13.451,4320,0.00486,0.5265,0.6268,2.75,119,43.2,3.91
+ArcA,Escherichia coli str. K-12 substr. MG1655,NC_000913.2,51,28,8.534,4320,0.00648,0.5484,0.6278,2.55,110,43.2,2.69
+LexA,Escherichia coli str. K-12 substr. MG1655,NC_000913.2,55,51,14.761,4320,0.01181,0.57,0.566,2.43,105,43.2,2.22
+DnaA,Escherichia coli str. K-12 substr. MG1655,NC_000913.2,27,13,8.15,4320,0.00301,0.5326,0.5684,2.41,104,43.2,2.55
+CcpA,Bacillus subtilis subsp. subtilis str. 168,NC_000964.3,33,28,8.763,4236,0.00661,0.5852,0.4841,2.34,99,42.4,0.0
+Fnr,Escherichia coli str. K-12 substr. MG1655,NC_000913.2,36,24,10.855,4320,0.00556,0.5162,0.5753,1.83,79,43.2,2.41
+MarA,Escherichia coli str. K-12 substr. MG1655,NC_000913.2,25,20,9.513,4320,0.00463,0.4758,0.5974,1.64,71,43.2,2.52
+ArgR,Escherichia coli str. K-12 substr. MG1655,NC_000913.2,24,9,11.804,4320,0.00208,0.4997,0.6332,1.53,66,43.2,3.03
+Spo0A,Bacillus subtilis subsp. subtilis str. 168,NC_000964.3,84,46,9.858,4236,0.01086,0.5118,0.5249,1.53,65,42.4,2.08
+MetJ,Escherichia coli str. K-12 substr. MG1655,NC_000913.2,24,17,13.529,4320,0.00394,0.4593,0.5233,1.37,59,43.2,1.62
+GlpR,Escherichia coli str. K-12 substr. MG1655,NC_000913.2,20,4,10.442,4320,0.00093,0.476,0.5431,1.37,59,43.2,1.34
+SoxS,Escherichia coli str. K-12 substr. MG1655,NC_000913.2,26,25,9.386,4320,0.00579,0.4893,0.5925,1.34,58,43.2,2.55
+SigB,Bacillus subtilis subsp. subtilis str. 168,NC_000964.3,45,45,6.566,4236,0.01062,0.5475,0.5666,1.04,44,42.4,2.05
+Lrp,Escherichia coli str. K-12 substr. MG1655,NC_000913.2,38,14,6.763,4320,0.00324,0.5481,0.618,0.97,42,43.2,2.34
+PvdS,Pseudomonas aeruginosa PAO1,NC_002516.2,25,25,9.701,5570,0.00449,0.4343,0.6737,0.9,50,55.7,8.33
