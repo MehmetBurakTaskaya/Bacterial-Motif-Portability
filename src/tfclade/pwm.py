@@ -134,11 +134,25 @@ class Motif:
 
     def __init__(self, factor: str, organism: str, accession: str,
                  sites: list[str], background: np.ndarray,
-                 pseudocount: float = PSEUDOCOUNT):
+                 pseudocount: float = PSEUDOCOUNT,
+                 flanks: list[tuple[str, str]] | None = None,
+                 operons: list[str] | None = None):
         self.factor = factor
         self.organism = organism
         self.accession = accession
         self.sites = list(sites)
+        #: the DNA on each side of each site, in the factor's own orientation,
+        #: kept because it is the null the matrix is judged against
+        self.flanks = list(flanks) if flanks is not None else [("", "")] * len(self.sites)
+        if len(self.flanks) != len(self.sites):
+            raise ValueError("one pair of flanks is needed per site")
+        #: the operon each site was reported for.  Several sites in one
+        #: promoter are one observation of the motif, not several, so this is
+        #: the unit that leave-one-out and the bootstrap work on.
+        self.operons = ([str(o) for o in operons] if operons is not None
+                        else [f"site{i}" for i in range(len(self.sites))])
+        if len(self.operons) != len(self.sites):
+            raise ValueError("one operon label is needed per site")
         self.background = np.asarray(background, dtype=float)
         self.counts = count_matrix(self.sites, pseudocount)
         self.frequencies = frequency_matrix(self.counts)
@@ -154,6 +168,10 @@ class Motif:
         return len(self.sites)
 
     @property
+    def n_operons(self) -> int:
+        return len(set(self.operons))
+
+    @property
     def total_ic(self) -> float:
         return float(self.ic.sum())
 
@@ -165,5 +183,5 @@ class Motif:
 
     def __repr__(self) -> str:
         return (f"Motif({self.factor} in {self.organism.split()[0]}, "
-                f"n={self.n_sites}, w={self.width}, "
+                f"n={self.n_sites} in {self.n_operons} operons, w={self.width}, "
                 f"IC={self.total_ic:.1f} bits, {self.consensus()})")

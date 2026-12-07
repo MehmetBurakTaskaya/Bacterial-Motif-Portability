@@ -50,7 +50,12 @@ def main() -> None:
         accession = part["accession"].iloc[0]
         widths = collections.Counter(part["sequence"].str.len())
         width, at_width = widths.most_common(1)[0]
-        chosen = [s for s in part["sequence"] if len(s) == width]
+        keep = part[part["sequence"].str.len() == width]
+        chosen = list(keep["sequence"])
+        chosen_flanks = [(str(l), str(r)) for l, r in
+                         zip(keep["left_flank"].fillna(""),
+                             keep["right_flank"].fillna(""))]
+        chosen_operons = [str(o) for o in keep["operon"].fillna("")]
 
         reason = ""
         if at_width < MIN_SITES_PWM:
@@ -58,7 +63,9 @@ def main() -> None:
         motif = None
         if not reason:
             motif = pwm.Motif(factor, organism, accession, chosen,
-                              backgrounds[accession], PSEUDOCOUNT)
+                              backgrounds[accession], PSEUDOCOUNT,
+                              flanks=chosen_flanks,
+                              operons=chosen_operons)
             if motif.width < MIN_WIDTH:
                 reason = f"width {motif.width} (needs {MIN_WIDTH})"
             elif motif.total_ic < MIN_IC_BITS:
@@ -66,6 +73,7 @@ def main() -> None:
 
         record = dict(factor=factor, organism=organism, accession=accession,
                       sites_verified=int(len(part)), sites_used=int(at_width),
+                      operons=int(keep["operon"].fillna("").nunique()),
                       width=int(width),
                       widths=json.dumps(dict(sorted(widths.items()))),
                       total_ic=round(motif.total_ic, 3) if motif else None,
@@ -90,10 +98,13 @@ def main() -> None:
                            min_ic_bits=MIN_IC_BITS, pseudocount=PSEUDOCOUNT),
         "motifs": [dict(factor=m.factor, organism=m.organism,
                         accession=m.accession, width=m.width,
-                        n_sites=m.n_sites, consensus=m.consensus(),
+                        n_sites=m.n_sites, n_operons=m.n_operons,
+                        consensus=m.consensus(),
                         total_ic=m.total_ic, ic=m.ic.tolist(),
                         background=m.background.tolist(),
-                        counts=m.counts.tolist(), sites=m.sites)
+                        counts=m.counts.tolist(), sites=m.sites,
+                        flanks=[list(f) for f in m.flanks],
+                        operons=m.operons)
                    for m in admitted],
     }
     OUT_JSON.parent.mkdir(parents=True, exist_ok=True)
@@ -103,7 +114,7 @@ def main() -> None:
           f"{sum(m.n_sites for m in admitted)} sites")
     for m in sorted(admitted, key=lambda m: -m.total_ic):
         print(f"  {m.factor:6s} {m.organism.split()[0][:12]:12s} n={m.n_sites:3d} "
-              f"w={m.width:2d} IC={m.total_ic:5.1f} bits "
+              f"op={m.n_operons:3d} w={m.width:2d} IC={m.total_ic:5.1f} bits "
               f"({m.total_ic / m.width:4.2f}/col)  {m.consensus()}")
     print(f"\nexcluded {len(excluded)}:")
     for r in excluded:

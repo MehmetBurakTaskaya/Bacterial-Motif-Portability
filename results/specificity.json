@@ -1,0 +1,10 @@
+{
+  "matrices": 18,
+  "separate_from_flanks": 18,
+  "significant_sign_test": 18,
+  "median_separation_flank": 0.98105,
+  "median_separation_shuffle": 0.9396,
+  "spearman_ic_vs_flank": 0.762641898864809,
+  "spearman_nsites_vs_flank": 0.07438020497886116,
+  "spearman_noperons_vs_flank": 0.3543390320520747
+}
