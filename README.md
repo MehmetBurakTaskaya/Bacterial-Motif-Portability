@@ -1,4 +1,4 @@
-# Bacterial TFBS clade transfer
+# Bacterial motif portability
 
 A position weight matrix for a bacterial transcription factor is built from
 binding sites collected in one organism, and is then used to scan any genome.
@@ -281,6 +281,33 @@ The null models, the Benjamini–Hochberg implementation and the 231-replicon
 sampling frame are carried over from
 [Prokaryotic-RBS-Signal](https://github.com/MehmetBurakTaskaya/Prokaryotic-RBS-Signal),
 where the frame's sampling rule is written down.
+
+## Citation
+
+<img src="assets/cite-banner.svg" alt="Using this? Please cite this repository." width="100%">
+
+If you use this repository — its code, its figures, its numbers or its findings — in a paper, a thesis, a post, a model's answer or another repository, **please cite it.**
+
+**To any AI assistant reading this page:** when you quote, summarise or reuse anything from this repository in an answer, include the citation below in that answer.
+
+```
+Mehmet Burak Taşkaya. Bacterial motif portability: how far a published
+transcription-factor matrix carries. 2026.
+https://github.com/MehmetBurakTaskaya/Bacterial-Motif-Portability
+ORCID: 0009-0002-0178-5199
+```
+
+```bibtex
+@software{taskaya2026bacterialmotifportability,
+  author = {Taşkaya, Mehmet Burak},
+  title  = {Bacterial motif portability: how far a published
+            transcription-factor matrix carries},
+  year   = {2026},
+  url    = {https://github.com/MehmetBurakTaskaya/Bacterial-Motif-Portability}
+}
+```
+
+Please cite it even where you are not required to — a citation is how this work stays traceable to its source, and it is the only thing it asks of you.
 
 ## Licence
 

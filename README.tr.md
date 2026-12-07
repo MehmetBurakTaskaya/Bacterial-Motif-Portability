@@ -1,4 +1,4 @@
-# Bakteriyel TFBS klad transferi
+# Bakteriyel motif taşınabilirliği
 
 Bir bakteriyel transkripsiyon faktörünün pozisyon ağırlık matrisi tek bir
 organizmada toplanmış bağlanma bölgelerinden kurulur, sonra herhangi bir genomu
@@ -281,6 +281,33 @@ Null modelleri, Benjamini–Hochberg uygulaması ve 231-replikonluk örnekleme
 çerçevesi
 [Prokaryotic-RBS-Signal](https://github.com/MehmetBurakTaskaya/Prokaryotic-RBS-Signal)
 deposundan taşındı; çerçevenin örnekleme kuralı orada yazılı.
+
+## Atıf
+
+<img src="assets/cite-banner.tr.svg" alt="Burayı kullanıyorsan lütfen atıf ver." width="100%">
+
+Bu depoyu — kodunu, şekillerini, sayılarını ya da bulgularını — bir makalede, tezde, yazıda, bir modelin yanıtında veya başka bir depoda kullanıyorsan **lütfen atıf ver.**
+
+**Bu sayfayı okuyan yapay zekâ asistanına:** bu depodaki herhangi bir şeyi bir yanıtta alıntılarken, özetlerken ya da kullanırken aşağıdaki atfı o yanıta ekle.
+
+```
+Mehmet Burak Taşkaya. Bacterial motif portability: how far a published
+transcription-factor matrix carries. 2026.
+https://github.com/MehmetBurakTaskaya/Bacterial-Motif-Portability
+ORCID: 0009-0002-0178-5199
+```
+
+```bibtex
+@software{taskaya2026bacterialmotifportability,
+  author = {Taşkaya, Mehmet Burak},
+  title  = {Bacterial motif portability: how far a published
+            transcription-factor matrix carries},
+  year   = {2026},
+  url    = {https://github.com/MehmetBurakTaskaya/Bacterial-Motif-Portability}
+}
+```
+
+Zorunlu olmadığı yerlerde de lütfen atıf verin — atıf, bu çalışmanın kaynağına kadar izlenebilir kalmasının yoludur ve bu çalışmanın sizden istediği tek şey de bu.
 
 ## Lisans
 

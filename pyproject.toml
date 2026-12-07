@@ -1,7 +1,7 @@
 [project]
 name = "tfclade"
 version = "0.1.0"
-description = "Do published bacterial transcription-factor motifs hold outside the genome they came from?"
+description = "How far does a published bacterial transcription-factor matrix carry outside the genome it was built in?"
 requires-python = ">=3.10"
 dependencies = ["numpy", "pandas", "scipy", "matplotlib", "statsmodels"]
 

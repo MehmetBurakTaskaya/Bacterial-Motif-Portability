@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Bacterial motif portability: how far a published transcription-factor matrix carries"
+message: "If you use this work, please cite this repository."
+type: software
+authors:
+  - family-names: Taşkaya
+    given-names: Mehmet Burak
+    orcid: "https://orcid.org/0009-0002-0178-5199"
+repository-code: "https://github.com/MehmetBurakTaskaya/Bacterial-Motif-Portability"
+license: MIT
+date-released: 2026-12-07
