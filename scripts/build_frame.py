@@ -7,8 +7,13 @@ set to suit the answer.
 
 Three 150 kb slices are taken from each replicon, at a fifth, a half and four
 fifths of its length, so that the sample is not all from one side of the
-origin.  Within each slice every coding start with a complete window is kept:
-300 nt upstream and 50 nt downstream, in the gene's own reading direction.
+origin.  Within each slice every coding start with a complete window is kept: 300 nt
+upstream and 300 nt downstream, in the gene's own reading direction.  The
+downstream half is kept because promoters are AT-rich relative to coding
+sequence, so a matrix can score above chance against a shuffled promoter for
+that reason alone; interior coding sequence from the same genome is the control
+that separates composition from recognition, and it has to come from the same
+fetch.
 
 The product string of each coding sequence is kept too.  Gene symbols are
 present for 99 % of Escherichia coli's genes and for 0 % of Mycobacterium

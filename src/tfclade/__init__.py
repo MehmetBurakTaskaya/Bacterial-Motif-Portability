@@ -24,7 +24,8 @@ MIN_IC_BITS = 6.0      # total information content a matrix must carry
 
 # --- promoter windows in the test frame -------------------------------------
 PROMOTER_UPSTREAM = 300   # nt fetched 5' of each start codon
-PROMOTER_DOWNSTREAM = 50  # nt kept 3' of it, for provenance and for nulls
+PROMOTER_DOWNSTREAM = 300  # nt kept 3' of it: interior coding sequence, the other control
+REGION_NT = 250           # nt compared on each side; see tfclade.transfer
 SLICE_NT = 150_000        # nt of each replicon slice fetched at one time
 SLICE_FRACTIONS = (0.20, 0.50, 0.80)
 

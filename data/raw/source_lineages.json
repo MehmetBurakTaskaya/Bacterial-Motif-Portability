@@ -1,0 +1,58 @@
+{
+ "224308": {
+  "name": "Bacillus subtilis subsp. subtilis str. 168",
+  "phylum": "Bacillota",
+  "tax_class": "Bacilli",
+  "order": "Caryophanales",
+  "family": "Bacillaceae",
+  "genus": "Bacillus"
+ },
+ "224911": {
+  "name": "Bradyrhizobium diazoefficiens USDA 110",
+  "phylum": "Pseudomonadota",
+  "tax_class": "Alphaproteobacteria",
+  "order": "Hyphomicrobiales",
+  "family": "Nitrobacteraceae",
+  "genus": "Bradyrhizobium"
+ },
+ "511145": {
+  "name": "Escherichia coli str. K-12 substr. MG1655",
+  "phylum": "Pseudomonadota",
+  "tax_class": "Gammaproteobacteria",
+  "order": "Enterobacterales",
+  "family": "Enterobacteriaceae",
+  "genus": "Escherichia"
+ },
+ "83332": {
+  "name": "Mycobacterium tuberculosis H37Rv",
+  "phylum": "Actinomycetota",
+  "tax_class": "Actinomycetes",
+  "order": "Mycobacteriales",
+  "family": "Mycobacteriaceae",
+  "genus": "Mycobacterium"
+ },
+ "208964": {
+  "name": "Pseudomonas aeruginosa PAO1",
+  "phylum": "Pseudomonadota",
+  "tax_class": "Gammaproteobacteria",
+  "order": "Pseudomonadales",
+  "family": "Pseudomonadaceae",
+  "genus": "Pseudomonas"
+ },
+ "272943": {
+  "name": "Cereibacter sphaeroides 2.4.1",
+  "phylum": "Pseudomonadota",
+  "tax_class": "Alphaproteobacteria",
+  "order": "Rhodobacterales",
+  "family": "Paracoccaceae",
+  "genus": "Cereibacter"
+ },
+ "93062": {
+  "name": "Staphylococcus aureus subsp. aureus COL",
+  "phylum": "Bacillota",
+  "tax_class": "Bacilli",
+  "order": "Caryophanales",
+  "family": "Staphylococcaceae",
+  "genus": "Staphylococcus"
+ }
+}
