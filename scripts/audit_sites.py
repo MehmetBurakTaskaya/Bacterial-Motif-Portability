@@ -54,9 +54,6 @@ def main() -> None:
     frame = pd.DataFrame.from_records(records)
     frame = frame.sort_values(["organism", "tf", "start_real"],
                               kind="mergesort", ignore_index=True)
-    OUT_CSV.parent.mkdir(parents=True, exist_ok=True)
-    frame.to_csv(OUT_CSV, index=False)
-
     # the coordinate convention, measured rather than assumed
     span = frame["end_published"] - frame["start_published"] + 1
     seqlen = frame["sequence"].str.len()
@@ -71,6 +68,9 @@ def main() -> None:
     sizes = frame.groupby(key, sort=False)["tf"].transform("size")
     frame["duplicate_group_size"] = sizes
     frame["is_first_of_group"] = ~frame.duplicated(subset=key, keep="first")
+
+    OUT_CSV.parent.mkdir(parents=True, exist_ok=True)
+    frame.to_csv(OUT_CSV, index=False)
 
     report: dict = {"sites_published": len(frame), "by_source": {}}
     report["coordinate_convention"] = dict(
