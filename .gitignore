@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+# fetched sequence, reproducible from scripts/ and not kept in the history
+data/raw/genomes/
+data/raw/slices/
+data/interim/

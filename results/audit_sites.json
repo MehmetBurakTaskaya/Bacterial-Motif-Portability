@@ -1,0 +1,136 @@
+{
+  "ambiguous_placements": 3,
+  "by_source": {
+    "Bacillus subtilis subsp. subtilis str. 168": {
+      "accession": "NC_000964.3",
+      "declared_label": "Bacillus subtilis (strain 168)",
+      "factors": 13,
+      "flank_checks": {
+        "left=5' right=3'": 312
+      },
+      "label_matches": true,
+      "located": 312,
+      "offsets": {
+        "1": 312
+      },
+      "sites": 312,
+      "strand_agreement": 312
+    },
+    "Bradyrhizobium diazoefficiens USDA 110": {
+      "accession": "NC_004463.1",
+      "declared_label": "Bradyrhizobium japonicum (strain USDA 110)",
+      "factors": 1,
+      "flank_checks": {
+        "left=5' right=3'": 10
+      },
+      "label_matches": true,
+      "located": 10,
+      "offsets": {
+        "1": 10
+      },
+      "sites": 10,
+      "strand_agreement": 10
+    },
+    "Escherichia coli str. K-12 substr. MG1655": {
+      "accession": "NC_000913.2",
+      "declared_label": "Escherichia coli (strain K12)",
+      "factors": 27,
+      "flank_checks": {
+        "left=5' right=3'": 1047
+      },
+      "label_matches": true,
+      "located": 1047,
+      "offsets": {
+        "1": 1047
+      },
+      "sites": 1047,
+      "strand_agreement": 1047
+    },
+    "Mycobacterium tuberculosis H37Rv": {
+      "accession": "NC_018143.1",
+      "declared_label": "Mycobacterium tuberculosis (strain H37Rv)",
+      "factors": 1,
+      "flank_checks": {
+        "left=5' right=3'": 10
+      },
+      "label_matches": true,
+      "located": 10,
+      "offsets": {
+        "1": 10
+      },
+      "sites": 10,
+      "strand_agreement": 10
+    },
+    "Pseudomonas aeruginosa PAO1": {
+      "accession": "NC_002516.2",
+      "declared_label": "Pseudomonas aeruginosa (strain ATCC 15692 - PAO1)",
+      "factors": 6,
+      "flank_checks": {
+        "left=5' right=3'": 104
+      },
+      "label_matches": true,
+      "located": 104,
+      "offsets": {
+        "1": 104
+      },
+      "sites": 104,
+      "strand_agreement": 104
+    },
+    "Rhodobacter sphaeroides 2.4.1 chromosome 1": {
+      "accession": "NC_007493.1",
+      "declared_label": "Rhodobacter sphaeroides (strain ATCC 17023 2.4.1 NCIB 8253 DSM 158)",
+      "factors": 1,
+      "flank_checks": {
+        "left=5' right=3'": 24
+      },
+      "label_matches": true,
+      "located": 24,
+      "offsets": {
+        "1": 24
+      },
+      "sites": 24,
+      "strand_agreement": 24
+    },
+    "Staphylococcus aureus subsp. aureus COL": {
+      "accession": "NC_002951.2",
+      "declared_label": "Synechococcus sp. (strain PCC 7942)",
+      "factors": 1,
+      "flank_checks": {
+        "left=5' right=3'": 18
+      },
+      "label_matches": false,
+      "located": 18,
+      "offsets": {
+        "1": 18
+      },
+      "sites": 18,
+      "strand_agreement": 18
+    }
+  },
+  "coordinate_convention": {
+    "offset_from_naive_one_based": {
+      "1": 1525
+    },
+    "span_minus_sequence_length": {
+      "1": 1525
+    }
+  },
+  "duplicates": {
+    "duplicate_groups": 53,
+    "largest_group": 4,
+    "rows_in_a_duplicate_group": 114,
+    "unique_records": 1464
+  },
+  "sites_published": 1525,
+  "totals": {
+    "factors": 48,
+    "flank_checks": {
+      "left=5' right=3'": 1525
+    },
+    "located": 1525,
+    "offsets": {
+      "1": 1525
+    },
+    "strand_agreement": 1525
+  }
+}
