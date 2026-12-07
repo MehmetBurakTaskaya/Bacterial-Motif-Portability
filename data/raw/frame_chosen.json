@@ -1,0 +1,1388 @@
+{
+"1118": {
+"accession": "NZ_CP191777.1",
+"length": 6132292,
+"taxid": 165597,
+"title": "Crocosphaera watsonii WH 8501 chromosome, complete genome"
+},
+"112": {
+"accession": "NZ_CP017641.1",
+"length": 8920478,
+"taxid": 1891926,
+"title": "Fuerstiella marisgermanici strain NH11 chromosome, complete genome"
+},
+"1127829": {
+"accession": "NZ_CP049055.1",
+"length": 4334932,
+"taxid": 174633,
+"title": "Candidatus Kuenenia stuttgartensis strain CSTR1 chromosome, complete genome"
+},
+"1150": {
+"accession": "NZ_CP178543.1",
+"length": 7712874,
+"taxid": 1972598,
+"title": "Capilliphycus salinus ALCB114379 voucher ALCB 114379 chromosome, complete genome"
+},
+"1161": {
+"accession": "NZ_CP054698.1",
+"length": 7733505,
+"taxid": 1472755,
+"title": "Nostoc edaphicum CCNP1411 chromosome, complete genome"
+},
+"118964": {
+"accession": "NZ_CP177252.1",
+"length": 3915113,
+"taxid": 367282,
+"title": "Deinococcus yunweiensis strain KCTC 3955 chromosome, complete genome"
+},
+"118969": {
+"accession": "NZ_CP192691.1",
+"length": 4225342,
+"taxid": 450,
+"title": "Legionella longbeachae strain BJCYW12.11 chromosome, complete genome"
+},
+"119069": {
+"accession": "NZ_AP018558.1",
+"length": 2223143,
+"taxid": 297,
+"title": "Hydrogenophilus thermoluteolus strain TH-1 chromosome, complete genome"
+},
+"1202465": {
+"accession": "NZ_CP018258.1",
+"length": 2092789,
+"taxid": 1839801,
+"title": "Dehalogenimonas formicexedens strain NSZ-14 chromosome, complete genome"
+},
+"1240482": {
+"accession": "NZ_CP007445.1",
+"length": 3139412,
+"taxid": 1196095,
+"title": "Gilliamella apicola strain wkB1 chromosome, complete genome"
+},
+"1313208": {
+"accession": "NZ_AP042472.1",
+"length": 5729291,
+"taxid": 760260,
+"title": "Oligosphaera ethanolica strain JCM 17152 chromosome, complete genome"
+},
+"134621": {
+"accession": "NZ_CP116615.1",
+"length": 4726914,
+"taxid": 2974023,
+"title": "Fontisphaera persica strain B-154 chromosome, complete genome"
+},
+"135613": {
+"accession": "NZ_CP018632.1",
+"length": 7783862,
+"taxid": 1192854,
+"title": "Granulosicoccus antarcticus IMCC3135 chromosome, complete genome"
+},
+"135614": {
+"accession": "NZ_CP166095.2",
+"length": 5226816,
+"taxid": 487821,
+"title": "Xanthomonas arboricola pv. corylina strain NCPPB 935 chromosome, complete genome"
+},
+"135615": {
+"accession": "NZ_CP171111.1",
+"length": 2657915,
+"taxid": 2718,
+"title": "Cardiobacterium hominis strain WGS1530 chromosome, complete genome"
+},
+"135618": {
+"accession": "NZ_CP194897.1",
+"length": 5294036,
+"taxid": 2485163,
+"title": "Methylocaldum gracile subsp. desertum strain 0917 chromosome, complete genome"
+},
+"135619": {
+"accession": "NZ_CP103300.1",
+"length": 6517136,
+"taxid": 1234143,
+"title": "Endozoicomonas euniceicola strain EF212 chromosome, complete genome"
+},
+"135622": {
+"accession": "NZ_AP024614.1",
+"length": 5040456,
+"taxid": 38313,
+"title": "Shewanella algae strain TUM17382 chromosome, complete genome"
+},
+"135623": {
+"accession": "NZ_CP041683.1",
+"length": 5193938,
+"taxid": 672,
+"title": "Vibrio vulnificus strain 7356 chromosome, complete genome"
+},
+"135624": {
+"accession": "NZ_CP156895.1",
+"length": 5293136,
+"taxid": 644,
+"title": "Aeromonas hydrophila strain 3 chromosome, complete genome"
+},
+"135625": {
+"accession": "NZ_CP127167.1",
+"length": 2228071,
+"taxid": 729,
+"title": "Parahaemophilus parainfluenzae strain HP01 chromosome, complete genome"
+},
+"136": {
+"accession": "NZ_CP181375.1",
+"length": 950857,
+"taxid": 1964448,
+"title": "Candidatus Borreliella tachyglossi strain G246 chromosome, complete genome"
+},
+"1385": {
+"accession": "NZ_CP167173.1",
+"length": 6331192,
+"taxid": 79263,
+"title": "Paenibacillus chitinolyticus strain NBRC 13296 chromosome, complete genome"
+},
+"1442155": {
+"accession": "NZ_CP149472.1",
+"length": 2756439,
+"taxid": 416213,
+"title": "MAG: Ferrovum myxofaciens isolate MI1B chromosome, complete genome"
+},
+"1485951": {
+"accession": "NZ_AP042388.1",
+"length": 1602177,
+"taxid": 240166,
+"title": "Desulfurobacterium pacificum strain JCM 12127 chromosome, complete genome"
+},
+"1495647": {
+"accession": "NZ_AP048900.1",
+"length": 3585550,
+"taxid": 1969742,
+"title": "MAG: Thermoflexus sp. isolate pMAG_1st_NSBR_Circle_020 chromosome, complete genome"
+},
+"1643682": {
+"accession": "NZ_CP165729.1",
+"length": 5867746,
+"taxid": 3237284,
+"title": "Geodermatophilus sp. SMS 5-13 chromosome, complete genome"
+},
+"1643684": {
+"accession": "NZ_CP060298.1",
+"length": 5629850,
+"taxid": 2762325,
+"title": "Nakamurella sp. PAMC28650 chromosome, complete genome"
+},
+"1643686": {
+"accession": "NZ_CP104712.1",
+"length": 3244989,
+"taxid": 159,
+"title": "Brachyspira hyodysenteriae strain ZH1261 chromosome, complete genome"
+},
+"1643687": {
+"accession": "NZ_CP073355.1",
+"length": 2515453,
+"taxid": 2828656,
+"title": "Thermospira aquatica strain F1F22 chromosome, complete genome"
+},
+"1643688": {
+"accession": "NZ_CP043880.1",
+"length": 4354848,
+"taxid": 312175,
+"title": "Leptospira interrogans serovar Bataviae strain 1548 chromosome, complete genome"
+},
+"1643822": {
+"accession": "NZ_CP063310.1",
+"length": 4175177,
+"taxid": 2690837,
+"title": "Eggerthella guodeyinii strain HF-1101 chromosome, complete genome"
+},
+"1643946": {
+"accession": "NZ_AP042414.1",
+"length": 2959436,
+"taxid": 1236046,
+"title": "Mesotoga infera strain JCM 18154 chromosome, complete genome"
+},
+"1643947": {
+"accession": "NZ_CP107547.1",
+"length": 2841299,
+"taxid": 2984951,
+"title": "Oceanotoga sp. DSM 15011 chromosome, complete genome"
+},
+"1663425": {
+"accession": "NZ_CP007139.1",
+"length": 5231762,
+"taxid": 661478,
+"title": "Fimbriimonas ginsengisoli Gsoil 348 chromosome, complete genome"
+},
+"1676649": {
+"accession": "NZ_AP014924.1",
+"length": 3817036,
+"taxid": 1555112,
+"title": "Limnochorda pilosa strain HC45 chromosome, complete genome"
+},
+"1692040": {
+"accession": "NZ_AP014936.1",
+"length": 3958814,
+"taxid": 1675686,
+"title": "Sulfurifustis variabilis strain skN76 chromosome, complete genome"
+},
+"1706369": {
+"accession": "NZ_CP174340.1",
+"length": 5573058,
+"taxid": 3243375,
+"title": "Microbulbifer maximicatervae (SeqCode) strain ANSA003 chromosome, complete genome"
+},
+"171549": {
+"accession": "NZ_CP081906.1",
+"length": 6922303,
+"taxid": 328812,
+"title": "Parabacteroides goldsteinii strain BFG-241 chromosome, complete genome"
+},
+"1737405": {
+"accession": "NZ_CP035282.1",
+"length": 3743723,
+"taxid": 2507161,
+"title": "Acidilutibacter cellobiosedens strain JN-28 chromosome, complete genome"
+},
+"1747768": {
+"accession": "NZ_CP036402.1",
+"length": 4637169,
+"taxid": 1670831,
+"title": "Egibacter rhizosphaerae strain EGI 80759 chromosome, complete genome"
+},
+"1755823": {
+"accession": "NZ_CP036250.1",
+"length": 3980161,
+"taxid": 1670830,
+"title": "Egicoccus halophilus strain EGI 80432 chromosome, complete genome"
+},
+"1769716": {
+"accession": "NZ_AP019551.1",
+"length": 1957762,
+"taxid": 1441386,
+"title": "Athalassotoga saccharophila strain NAS-01 chromosome, complete genome"
+},
+"1771349": {
+"accession": "NZ_CP063458.1",
+"length": 7189892,
+"taxid": 2807512,
+"title": "Humisphaera borealis strain M1803 chromosome, complete genome"
+},
+"1775403": {
+"accession": "NZ_CP031704.1",
+"length": 5373342,
+"taxid": 2303331,
+"title": "Solimonas sp. K1W22B-7 chromosome, complete genome"
+},
+"1779134": {
+"accession": "NZ_CP042468.1",
+"length": 8047206,
+"taxid": 2292766,
+"title": "Persicimonas caeni strain YN101 chromosome, complete genome"
+},
+"1783344": {
+"accession": "NZ_CP009498.1",
+"length": 1588979,
+"taxid": 1408281,
+"title": "Endomicrobium proavitum strain Rsa215 chromosome, complete genome"
+},
+"1843488": {
+"accession": "NZ_CP195918.1",
+"length": 2488869,
+"taxid": 33025,
+"title": "Phascolarctobacterium faecium strain BR41A chromosome, complete genome"
+},
+"1843489": {
+"accession": "NZ_AP042418.1",
+"length": 2882543,
+"taxid": 1675036,
+"title": "Megasphaera hexanoica strain JCM 31403 chromosome, complete genome"
+},
+"1853223": {
+"accession": "NZ_CP027806.1",
+"length": 4294247,
+"taxid": 1457365,
+"title": "Cyclonatronum proteinivorum strain Omega chromosome, complete genome"
+},
+"1853224": {
+"accession": "NZ_CP177357.1",
+"length": 4167368,
+"taxid": 3391614,
+"title": "Rubrivirga halophila strain IMCC45206 chromosome, complete genome"
+},
+"1853229": {
+"accession": "NZ_CP135920.1",
+"length": 8543337,
+"taxid": 3076558,
+"title": "Paraflavitalea speifideaquila strain BL16E chromosome, complete genome"
+},
+"186328": {
+"accession": "NZ_CP195751.1",
+"length": 3137804,
+"taxid": 3438326,
+"title": "Spiroplasma sp. sMd chromosome, complete genome"
+},
+"186329": {
+"accession": "NZ_AP024412.1",
+"length": 1885846,
+"taxid": 2735436,
+"title": "Mariniplasma anaerobium strain Mahy22 chromosome, complete genome"
+},
+"186802": {
+"accession": "NZ_AP024849.1",
+"length": 6041432,
+"taxid": 704125,
+"title": "Clostridium gelidum strain C5S11 chromosome, complete genome"
+},
+"186826": {
+"accession": "NZ_CP014912.1",
+"length": 3235324,
+"taxid": 240427,
+"title": "Secundilactobacillus paracollinoides strain TMW 1.1979 chromosome, complete genome"
+},
+"188710": {
+"accession": "NZ_CP048877.1",
+"length": 2287345,
+"taxid": 1936021,
+"title": "Thermosulfuriphilus ammonigenes strain ST65 chromosome, complete genome"
+},
+"1890424": {
+"accession": "NZ_AP031572.1",
+"length": 3671396,
+"taxid": 3144951,
+"title": "Synechocystis sp. LKSZ1 chromosome, complete genome"
+},
+"1890505": {
+"accession": "NZ_CP097480.1",
+"length": 6353536,
+"taxid": 2653189,
+"title": "Chroococcidiopsis sp. CCNUC1 chromosome, complete genome"
+},
+"189769": {
+"accession": "NZ_CP084704.1",
+"length": 2952993,
+"taxid": 936456,
+"title": "Desulfurispirillum indicum strain A2 chromosome, complete genome"
+},
+"189778": {
+"accession": "NZ_CP116968.1",
+"length": 4796525,
+"taxid": 3020899,
+"title": "Candidatus Nitrospira neomarina strain DK chromosome, complete genome"
+},
+"191393": {
+"accession": "NZ_CP035108.1",
+"length": 2997552,
+"taxid": 139438,
+"title": "Geovibrio thiophilus strain DSM 11263 chromosome, complete genome"
+},
+"191411": {
+"accession": "NZ_CP110623.1",
+"length": 3024552,
+"taxid": 2992242,
+"title": "Prosthecochloris sp. SCSIO W1101 chromosome, complete genome"
+},
+"1921002": {
+"accession": "NZ_CP008941.1",
+"length": 2470036,
+"taxid": 91604,
+"title": "Candidatus Odyssella acanthamoebae isolate PRA3 chromosome, complete genome"
+},
+"1921567": {
+"accession": "NZ_AP042408.1",
+"length": 3443707,
+"taxid": 1804997,
+"title": "Micropepsis pineolensis strain JCM 30711 chromosome, complete genome"
+},
+"1921782": {
+"accession": "NZ_CP010904.1",
+"length": 2949723,
+"taxid": 1307763,
+"title": "Kiritimatiella glycovorans strain L21-Fru-AB chromosome, complete genome"
+},
+"1934945": {
+"accession": "NZ_CP014671.1",
+"length": 3243537,
+"taxid": 1810504,
+"title": "Immundisolibacter cernigliae strain TR3.2 chromosome, complete genome"
+},
+"1936988": {
+"accession": "NZ_AP026867.1",
+"length": 7583665,
+"taxid": 2864201,
+"title": "Aureispira anguillae strain EL160426 chromosome, complete genome"
+},
+"1955042": {
+"accession": "NZ_AP048958.1",
+"length": 2524658,
+"taxid": 3100528,
+"title": "MAG: Gloeomargarita sp. isolate pMAG_1st_SY_Circle_004 chromosome, complete genome"
+},
+"1962852": {
+"accession": "NZ_CP018099.1",
+"length": 4978541,
+"taxid": 880073,
+"title": "Caldithrix abyssi DSM 13497 strain LF13 chromosome, complete genome"
+},
+"1963360": {
+"accession": "NZ_AP017977.1",
+"length": 2586667,
+"taxid": 1353976,
+"title": "Neochlamydia sp. S13 chromosome, complete genome"
+},
+"1970189": {
+"accession": "NZ_CP046401.1",
+"length": 7811310,
+"taxid": 2681766,
+"title": "Maribellus comscasis strain WC007 chromosome, complete genome"
+},
+"200644": {
+"accession": "NZ_CP099966.1",
+"length": 5050391,
+"taxid": 2956784,
+"title": "Chryseobacterium paludis strain CJ51 chromosome, complete genome"
+},
+"200666": {
+"accession": "NZ_CP170602.1",
+"length": 7410467,
+"taxid": 3349874,
+"title": "Mucilaginibacter sediminis strain AW1-7 chromosome, complete genome"
+},
+"2024973": {
+"accession": "NZ_CP123622.1",
+"length": 3654982,
+"taxid": 2976982,
+"title": "Pigmentibacter sp. JX0631 chromosome, complete genome"
+},
+"2024979": {
+"accession": "NZ_CP139487.1",
+"length": 4153408,
+"taxid": 28202,
+"title": "Peredibacter starrii strain A3.12 chromosome, complete genome"
+},
+"203491": {
+"accession": "NZ_CP084118.1",
+"length": 2418422,
+"taxid": 851,
+"title": "Fusobacterium nucleatum strain KCOM1981 chromosome, complete genome"
+},
+"2037": {
+"accession": "NZ_CP124548.1",
+"length": 3980311,
+"taxid": 1659,
+"title": "Actinomyces israelii strain F0345 chromosome, complete genome"
+},
+"2039638": {
+"accession": "NZ_CP016769.1",
+"length": 1460061,
+"taxid": 1884913,
+"title": "Candidatus Planktophila lacus isolate MMS-21-148 chromosome, complete genome"
+},
+"204433": {
+"accession": "NZ_AP040868.1",
+"length": 7705579,
+"taxid": 3421940,
+"title": "Humiphilus diazotrophicus strain JemMK663 chromosome, complete genome"
+},
+"204441": {
+"accession": "NZ_CP030265.1",
+"length": 5869433,
+"taxid": 2233999,
+"title": "Skermanella pratensis strain W17 chromosome, complete genome"
+},
+"204455": {
+"accession": "NZ_CP127247.1",
+"length": 4839724,
+"taxid": 2997337,
+"title": "Parasedimentitalea psychrophila strain QS115 chromosome, complete genome"
+},
+"204457": {
+"accession": "NZ_CP059319.1",
+"length": 5724744,
+"taxid": 160791,
+"title": "Rhizorhabdus wittichii strain MPO218 chromosome, complete genome"
+},
+"204458": {
+"accession": "NZ_CP048815.1",
+"length": 5732418,
+"taxid": 2010972,
+"title": "Caulobacter rhizosphaerae strain KCTC 52515 chromosome, complete genome"
+},
+"206351": {
+"accession": "NZ_CP066126.1",
+"length": 5334040,
+"taxid": 1778675,
+"title": "Chromobacterium rhizoryzae strain 32279 chromosome, complete genome"
+},
+"206389": {
+"accession": "NZ_CP059560.1",
+"length": 5407396,
+"taxid": 76116,
+"title": "Aromatoleum petrolei strain ToN1 chromosome, complete genome"
+},
+"2066490": {
+"accession": "NZ_CP041025.1",
+"length": 4189011,
+"taxid": 2043170,
+"title": "Paremcibacter congregatus strain ZYLT chromosome, complete genome"
+},
+"2085": {
+"accession": "NZ_CP144020.1",
+"length": 1197145,
+"taxid": 2103,
+"title": "Mycoplasma mycoides subsp. mycoides strain 6364 chromosome, complete genome"
+},
+"2093819": {
+"accession": "NZ_CP124549.1",
+"length": 823929,
+"taxid": 2093824,
+"title": "Nanosynbacter lyticus strain ML1 chromosome, complete genome"
+},
+"2093825": {
+"accession": "NZ_CP124550.1",
+"length": 864133,
+"taxid": 3043284,
+"title": "Candidatus Southlakia epibionticum strain ML1 chromosome, complete genome"
+},
+"2109260": {
+"accession": "NZ_AP024152.1",
+"length": 7430669,
+"taxid": 2562437,
+"title": "Arboribacterium acericorticis strain IAD-21 chromosome, complete genome"
+},
+"213115": {
+"accession": "NZ_CP182344.1",
+"length": 4485098,
+"taxid": 3722738,
+"title": "MAG: Maridesulfovibrio spiralis (SeqCode) isolate LRMN2-isolate chromosome, complete genome"
+},
+"213118": {
+"accession": "NZ_CP159846.1",
+"length": 9639276,
+"taxid": 859321,
+"title": "Desulfosarcina variabilis str. Montpellier chromosome, complete genome"
+},
+"213462": {
+"accession": "NZ_AP042420.1",
+"length": 3797180,
+"taxid": 869805,
+"title": "Desulfosoma profundi strain JCM 16410 chromosome, complete genome"
+},
+"213481": {
+"accession": "NZ_AP029176.1",
+"length": 4132163,
+"taxid": 3113895,
+"title": "Bdellovibrio sp. HAGR004 chromosome, complete genome"
+},
+"213849": {
+"accession": "NZ_CP157576.1",
+"length": 2957894,
+"taxid": 505249,
+"title": "Malaciobacter marinus strain 5JY chromosome, complete genome"
+},
+"219686": {
+"accession": "NZ_AP040875.1",
+"length": 5797835,
+"taxid": 3417965,
+"title": "Leucogemmata humicola strain ag2_l2_5A chromosome, complete genome"
+},
+"225057": {
+"accession": "NZ_CP045571.1",
+"length": 3415726,
+"taxid": 637390,
+"title": "Acidithiobacillus thiooxidans ATCC 19377 chromosome, complete genome"
+},
+"235899": {
+"accession": "NZ_AP026671.1",
+"length": 1905901,
+"taxid": 1069081,
+"title": "Nitratiruptor tergarcus DSM 16512 chromosome, complete genome"
+},
+"2364208": {
+"accession": "NZ_CP062983.1",
+"length": 5631885,
+"taxid": 2710758,
+"title": "Phototrophicus methaneseepsis strain ZRK33 chromosome, complete genome"
+},
+"2419": {
+"accession": "NZ_CP009277.1",
+"length": 2254399,
+"taxid": 548918,
+"title": "Fervidobacterium riparium strain 1445 chromosome, complete genome"
+},
+"2483366": {
+"accession": "NZ_CP019791.1",
+"length": 4250973,
+"taxid": 1936003,
+"title": "Anaerohalosphaera lusitana strain ST-NAGAB-D1 chromosome, complete genome"
+},
+"2493627": {
+"accession": "NZ_CP180352.1",
+"length": 4635690,
+"taxid": 2493630,
+"title": "MAG: Minwuia sp. isolate contig_746 chromosome, complete genome"
+},
+"2494207": {
+"accession": "NZ_AP025739.1",
+"length": 7645051,
+"taxid": 2219043,
+"title": "Capsulimonas corticalis strain AX-7 chromosome, complete genome"
+},
+"2495578": {
+"accession": "NZ_CP047156.1",
+"length": 4018808,
+"taxid": 1891644,
+"title": "Epidermidibacterium keratini strain EPI-7 chromosome, complete genome"
+},
+"2497644": {
+"accession": "NZ_CP025544.1",
+"length": 1174272,
+"taxid": 2066483,
+"title": "Candidatus Chromulinivorax destructor strain SeV1 chromosome, complete genome"
+},
+"255473": {
+"accession": "NZ_CP118166.1",
+"length": 3472649,
+"taxid": 1866326,
+"title": "Hyphococcus flavus strain MCCC 1K03223 chromosome, complete genome"
+},
+"2562243": {
+"accession": "NZ_AP017470.1",
+"length": 2317141,
+"taxid": 981385,
+"title": "Thermotomaculum hydrothermale strain AC55 chromosome, complete genome"
+},
+"2599632": {
+"accession": "NZ_AP025523.1",
+"length": 3508363,
+"taxid": 3016050,
+"title": "Vulcanimicrobium alpinum strain WC8-2 chromosome, complete genome"
+},
+"2682226": {
+"accession": "NZ_CP115149.1",
+"length": 2767986,
+"taxid": 3004094,
+"title": "Tepidiforma flava strain YIM 72310 chromosome, complete genome"
+},
+"2691354": {
+"accession": "NZ_CP036274.1",
+"length": 9007740,
+"taxid": 2528021,
+"title": "Anatilimnocola aggregata strain ETA_A8 chromosome, complete genome"
+},
+"2691355": {
+"accession": "NZ_CP053452.2",
+"length": 9832702,
+"taxid": 2774151,
+"title": "Frigoriglobus tundricola strain PL17 chromosome, complete genome"
+},
+"2691356": {
+"accession": "NZ_CP155447.1",
+"length": 10774123,
+"taxid": 3120278,
+"title": "Singulisphaera photorubra strain Ch08 chromosome, complete genome"
+},
+"2762275": {
+"accession": "NZ_CP133611.1",
+"length": 3260434,
+"taxid": 332249,
+"title": "Truepera radiovictrix strain CIP 108686 chromosome, complete genome"
+},
+"2770089": {
+"accession": "NZ_AP046092.1",
+"length": 3746722,
+"taxid": 3683984,
+"title": "Biomaibacter sp. TOL chromosome, complete genome"
+},
+"2786987": {
+"accession": "NZ_CP059066.1",
+"length": 3102782,
+"taxid": 2751313,
+"title": "Koleobacter methoxysyntrophicus strain NRmbB1 chromosome, complete genome"
+},
+"2790996": {
+"accession": "NZ_CP166874.1",
+"length": 1254345,
+"taxid": 33922,
+"title": "Mycoplasmopsis agassizii strain 55P4 chromosome, complete genome"
+},
+"2800059": {
+"accession": "NZ_CP163423.1",
+"length": 3450490,
+"taxid": 570162,
+"title": "Fretibacter rubidus strain JCM 15585 chromosome, complete genome"
+},
+"2800060": {
+"accession": "NZ_CP047045.1",
+"length": 3864763,
+"taxid": 2686094,
+"title": "Vitreimonas silvestris strain 0127_4 chromosome, complete genome"
+},
+"2805415": {
+"accession": "NZ_CP097463.1",
+"length": 4515412,
+"taxid": 2944128,
+"title": "Jatrophihabitans cynanchi strain SB3-54 chromosome, complete genome"
+},
+"2811503": {
+"accession": "NZ_AP022873.1",
+"length": 2370875,
+"taxid": 2715679,
+"title": "Dissulfurispira thermophila strain T55J chromosome, complete genome"
+},
+"2843198": {
+"accession": "NZ_CP064356.1",
+"length": 3679875,
+"taxid": 2843216,
+"title": "Miltoncostaea oceani strain SCSIO 61214 chromosome, complete genome"
+},
+"2847775": {
+"accession": "NZ_CP065383.1",
+"length": 3101225,
+"taxid": 2847778,
+"title": "Atribacter laminatus strain RT761 chromosome, complete genome"
+},
+"2881377": {
+"accession": "NZ_CP159508.1",
+"length": 5355912,
+"taxid": 3158965,
+"title": "Pseudanabaena minima str. Chao 2107 chromosome, complete genome"
+},
+"2887326": {
+"accession": "NZ_CP061655.1",
+"length": 4192309,
+"taxid": 1530123,
+"title": "Acinetobacter seifertii strain AS33 chromosome, complete genome"
+},
+"2887327": {
+"accession": "NZ_AP045917.1",
+"length": 2943512,
+"taxid": 3680434,
+"title": "Kangiella sp. M94 chromosome, complete genome"
+},
+"2897347": {
+"accession": "NZ_AP019860.1",
+"length": 9503417,
+"taxid": 2596890,
+"title": "Candidatus Uabimicrobium amorphum strain SRT547 chromosome, complete genome"
+},
+"29": {
+"accession": "NZ_CP043494.1",
+"length": 13217192,
+"taxid": 83450,
+"title": "Archangium minus strain Cbm 6 chromosome, complete genome"
+},
+"2900568": {
+"accession": "NZ_CP054059.1",
+"length": 1129696,
+"taxid": 2735562,
+"title": "Candidatus Absconditicoccus praedator strain M39-6 chromosome, complete genome"
+},
+"2907185": {
+"accession": "NZ_CP047593.1",
+"length": 3882676,
+"taxid": 2697043,
+"title": "Tichowtungia aerotolerans strain S-5007 chromosome, complete genome"
+},
+"2910145": {
+"accession": "NZ_CP015136.1",
+"length": 7480314,
+"taxid": 1855912,
+"title": "Luteitalea pratensis strain DSM 100886 isolate HEG_-6_39 chromosome, complete genome"
+},
+"2914038": {
+"accession": "NZ_CP175563.1",
+"length": 3252431,
+"taxid": 43774,
+"title": "Syntrophus buswellii strain DSM 102354 chromosome, complete genome"
+},
+"2923288": {
+"accession": "NZ_CP083760.1",
+"length": 3266086,
+"taxid": 2875962,
+"title": "Candidatus Sulfidibacterium hydrothermale isolate EPR1 chromosome, complete genome"
+},
+"292629": {
+"accession": "NZ_AP018437.1",
+"length": 3519887,
+"taxid": 913107,
+"title": "Pelolinea submarina strain MO-CFX1 chromosome, complete genome"
+},
+"2975284": {
+"accession": "NZ_CP092900.1",
+"length": 1007335,
+"taxid": 2919598,
+"title": "Candidatus Comchoanobacter bicostacola strain Comchoano-1 chromosome, complete genome"
+},
+"2975519": {
+"accession": "NZ_CP048914.1",
+"length": 1958905,
+"taxid": 2782163,
+"title": "Candidatus Xianfuyuplasma coldseepsis strain zrk13 chromosome, complete genome"
+},
+"3002444": {
+"accession": "NZ_CP020921.1",
+"length": 1774794,
+"taxid": 1794699,
+"title": "Thermodesulfobium acidiphilum strain 3127-1 chromosome, complete genome"
+},
+"3024411": {
+"accession": "NZ_CP050698.1",
+"length": 6751878,
+"taxid": 2569541,
+"title": "Desulfosediminicola flagellatus strain IMCC35005 chromosome, complete genome"
+},
+"3024414": {
+"accession": "NZ_AP042460.1",
+"length": 5748599,
+"taxid": 1261393,
+"title": "Desulfatiglans parachlorophenolica strain JCM 19179 chromosome, complete genome"
+},
+"3031668": {
+"accession": "NZ_CP087999.1",
+"length": 5258610,
+"taxid": 2897342,
+"title": "Geomonas sp. RF6 chromosome, complete genome"
+},
+"3031712": {
+"accession": "NZ_CP012672.1",
+"length": 14598830,
+"taxid": 56,
+"title": "Sorangium cellulosum strain So ce836 chromosome, complete genome"
+},
+"3031713": {
+"accession": "NZ_CP114040.1",
+"length": 13228663,
+"taxid": 2995304,
+"title": "Nannocystis punicea strain FL3 chromosome, complete genome"
+},
+"3039167": {
+"accession": "NZ_CP121694.1",
+"length": 3720236,
+"taxid": 3039180,
+"title": "Metallumcola ferriviriculae strain MK1 chromosome, complete genome"
+},
+"3060226": {
+"accession": "NZ_CP011971.1",
+"length": 3467246,
+"taxid": 465721,
+"title": "Steroidobacter denitrificans strain DSM 18526 chromosome, complete genome"
+},
+"3071001": {
+"accession": "NZ_CP034791.1",
+"length": 2905633,
+"taxid": 1222016,
+"title": "Caldicellulosiruptor changbaiensis strain CBS-Z chromosome, complete genome"
+},
+"307595": {
+"accession": "NZ_CP063845.1",
+"length": 4921229,
+"taxid": 2781736,
+"title": "Gloeobacter morelensis MG652769 chromosome, complete genome"
+},
+"3079744": {
+"accession": "NZ_AP026075.1",
+"length": 6415507,
+"taxid": 2954813,
+"title": "Acaryochloris marina MBIC10699 chromosome, complete genome"
+},
+"3079748": {
+"accession": "NZ_CP182236.1",
+"length": 7506658,
+"taxid": 3398834,
+"title": "Egbenema bharatensis FJBBOT/2019 chromosome, complete genome"
+},
+"3079749": {
+"accession": "NZ_CP083582.1",
+"length": 7298027,
+"taxid": 2653194,
+"title": "Kovacikia minuta CCNUW1 strain CCNU0001 chromosome, complete genome"
+},
+"3079753": {
+"accession": "NZ_CP017599.1",
+"length": 9673108,
+"taxid": 1458985,
+"title": "Moorena producens PAL-8-15-08-1 chromosome, complete genome"
+},
+"3082720": {
+"accession": "NZ_CP016105.1",
+"length": 4351629,
+"taxid": 1496,
+"title": "Clostridioides difficile strain DSM 29630 chromosome, complete genome"
+},
+"3082768": {
+"accession": "NZ_CP029256.1",
+"length": 2969292,
+"taxid": 626937,
+"title": "Christensenella minuta strain DSM 22607 chromosome, complete genome"
+},
+"3084968": {
+"accession": "NZ_AP018724.1",
+"length": 3246214,
+"taxid": 1972068,
+"title": "Sulfurivermis fontis strain JG42 chromosome, complete genome"
+},
+"3085109": {
+"accession": "NZ_AP024239.1",
+"length": 3567646,
+"taxid": 2795687,
+"title": "Thiohalobacter sp. COW1 chromosome, complete genome"
+},
+"3085636": {
+"accession": "NZ_AP039368.1",
+"length": 6521274,
+"taxid": 1720294,
+"title": "Eisenbergiella massiliensis strain T19-St20 chromosome, complete genome"
+},
+"3086087": {
+"accession": "NZ_CP054699.1",
+"length": 3558951,
+"taxid": 338645,
+"title": "Candidatus Contubernalis alkaliaceticus strain Z-7904 chromosome, complete genome"
+},
+"3104269": {
+"accession": "NZ_CP016268.1",
+"length": 4059891,
+"taxid": 1548547,
+"title": "Woeseia oceani strain XK5 chromosome, complete genome"
+},
+"3108222": {
+"accession": "NZ_CP121049.1",
+"length": 5196516,
+"taxid": 171437,
+"title": "Tistrella mobilis strain L5 chromosome, complete genome"
+},
+"3119832": {
+"accession": "NZ_CP159807.1",
+"length": 2399624,
+"taxid": 3231000,
+"title": "Candidatus Ponderosibacter sp. Uisw_141_02 chromosome, complete genome"
+},
+"3120114": {
+"accession": "NZ_AP038758.1",
+"length": 1537346,
+"taxid": 3238481,
+"title": "Minisyncoccus archaeiphilus strain PMX.108 chromosome, complete genome"
+},
+"3120394": {
+"accession": "NZ_AP043913.1",
+"length": 4111093,
+"taxid": 253314,
+"title": "Acetivibrio straminisolvens strain JCM 21531 chromosome, complete genome"
+},
+"3120395": {
+"accession": "NZ_CP192599.1",
+"length": 5868228,
+"taxid": 3422307,
+"title": "Humitalea sp. 24SJ18S-53 chromosome, complete genome"
+},
+"3120450": {
+"accession": "NZ_CP080953.1",
+"length": 2659005,
+"taxid": 2866627,
+"title": "Hydrogenibacillus sp. N12 chromosome, complete genome"
+},
+"3120453": {
+"accession": "NZ_AP013035.1",
+"length": 1816670,
+"taxid": 1298851,
+"title": "Thermosulfidibacter takaii ABI70S6 chromosome, complete genome"
+},
+"3120456": {
+"accession": "NZ_CP084606.1",
+"length": 3239032,
+"taxid": 2880008,
+"title": "Brucepastera parasyntrophica strain RmG11 chromosome, complete genome"
+},
+"3143247": {
+"accession": "NZ_CP046147.1",
+"length": 3094136,
+"taxid": 3038979,
+"title": "Candidatus Lucifugimonas marina strain JH1073 chromosome, complete genome"
+},
+"32003": {
+"accession": "NZ_CP053069.1",
+"length": 4563145,
+"taxid": 2732067,
+"title": "Usitatibacter rugosus strain 0125_3 chromosome, complete genome"
+},
+"32064": {
+"accession": "NZ_CP097099.1",
+"length": 8637622,
+"taxid": 2939416,
+"title": "Kouleothrix sp. 19917 chromosome, complete genome"
+},
+"32069": {
+"accession": "NZ_AP048951.1",
+"length": 1860130,
+"taxid": 2053621,
+"title": "MAG: Sulfurihydrogenibium sp. isolate pMAG_1st_NWPT_Circle_002 chromosome, complete genome"
+},
+"332160": {
+"accession": "NZ_CP063849.1",
+"length": 9476802,
+"taxid": 1473598,
+"title": "Paludibaculum fermentans strain P105 chromosome, complete genome"
+},
+"3377526": {
+"accession": "NZ_AP035449.1",
+"length": 2788509,
+"taxid": 3377529,
+"title": "Fidelibacter multiformis strain IA91 chromosome, complete genome"
+},
+"3381667": {
+"accession": "NZ_CP144380.1",
+"length": 4224903,
+"taxid": 3119007,
+"title": "Gaopeijia maritima strain DH-78 chromosome, complete genome"
+},
+"3399795": {
+"accession": "NZ_CP016343.1",
+"length": 359359,
+"taxid": 91844,
+"title": "Candidatus Portiera aleyrodidarum strain China 1 chromosome, complete genome"
+},
+"3444225": {
+"accession": "NZ_CP036279.1",
+"length": 7613473,
+"taxid": 2527975,
+"title": "Kolteria novifilia strain Pan216 chromosome, complete genome"
+},
+"3462472": {
+"accession": "NZ_CP131056.1",
+"length": 4257964,
+"taxid": 3064829,
+"title": "Radicibacter daui strain UR115 chromosome, complete genome"
+},
+"3467296": {
+"accession": "NZ_CP180204.1",
+"length": 4841864,
+"taxid": 1497974,
+"title": "Georgenia sp. SUBG003 chromosome, complete genome"
+},
+"3477252": {
+"accession": "NZ_CP130454.1",
+"length": 3952382,
+"taxid": 1448929,
+"title": "Fervidibacter sacchari strain PD1 chromosome, complete genome"
+},
+"356": {
+"accession": "NZ_CP132565.1",
+"length": 9940420,
+"taxid": 3068009,
+"title": "Bradyrhizobium sp. 19AcNV335.1.1 chromosome, complete genome"
+},
+"362534": {
+"accession": "NZ_CP061205.1",
+"length": 4041658,
+"taxid": 2161677,
+"title": "Kordiimonas pumila strain N18 chromosome, complete genome"
+},
+"3788920": {
+"accession": "NZ_AP038914.1",
+"length": 2289766,
+"taxid": 3388968,
+"title": "Caldifarcimen microaerophilum strain sy37 chromosome, complete genome"
+},
+"3796085": {
+"accession": "NZ_CP026657.1",
+"length": 4483042,
+"taxid": 2946587,
+"title": "Acetispira formosa (nom. nud.) strain Smac51 chromosome, complete genome"
+},
+"388448": {
+"accession": "NZ_CP035758.1",
+"length": 11340617,
+"taxid": 2509675,
+"title": "Ktedonosporobacter rubrisoli strain SCAWS-G2 chromosome, complete genome"
+},
+"415000": {
+"accession": "NZ_CP109796.1",
+"length": 7820080,
+"taxid": 1184151,
+"title": "Termitidicoccus mucosus strain TSB47 chromosome, complete genome"
+},
+"415001": {
+"accession": "NZ_CP136920.1",
+"length": 5798774,
+"taxid": 3080537,
+"title": "Rubellicoccus peritrichatus strain CR14 isolate coral tank chromosome, complete genome"
+},
+"453227": {
+"accession": "NZ_AP028679.1",
+"length": 4479191,
+"taxid": 3058419,
+"title": "Desulfoferula mesophila strain 12FAK chromosome, complete genome"
+},
+"475963": {
+"accession": "NZ_AP042421.1",
+"length": 5254420,
+"taxid": 859243,
+"title": "Caldilinea tarbellica strain JCM 16120 chromosome, complete genome"
+},
+"48461": {
+"accession": "NZ_AP043782.1",
+"length": 6449430,
+"taxid": 445931,
+"title": "Prosthecobacter fluviatilis strain JCM 14805 chromosome, complete genome"
+},
+"485256": {
+"accession": "NZ_CP054394.1",
+"length": 3264732,
+"taxid": 2742683,
+"title": "Natranaerofaba carboxydovora strain ANCO1 chromosome, complete genome"
+},
+"510684": {
+"accession": "NZ_CP098747.1",
+"length": 4067215,
+"taxid": 2950108,
+"title": "Sneathiella marina strain PHK-P5 chromosome, complete genome"
+},
+"51291": {
+"accession": "NZ_CP137902.1",
+"length": 1222815,
+"taxid": 2766982,
+"title": "Chlamydia crocodili strain 18-14 chromosome, complete genome"
+},
+"526525": {
+"accession": "NZ_AP042444.1",
+"length": 4319598,
+"taxid": 265178,
+"title": "Breznakia pachnodae strain JCM 30191 chromosome, complete genome"
+},
+"533206": {
+"accession": "NZ_CP071793.1",
+"length": 11786365,
+"taxid": 2818388,
+"title": "Sulfidibacter corallicola strain M133 chromosome, complete genome"
+},
+"53433": {
+"accession": "NZ_CP032760.1",
+"length": 4035760,
+"taxid": 2382161,
+"title": "Halocella sp. SP3-1 chromosome, complete genome"
+},
+"54526": {
+"accession": "NZ_CP159821.1",
+"length": 1448726,
+"taxid": 3230982,
+"title": "Candidatus Pelagibacter sp. Uisw_101 chromosome, complete genome"
+},
+"574975": {
+"accession": "NZ_CP132910.1",
+"length": 5248135,
+"taxid": 3068893,
+"title": "Geothrix sp. 21YS21S-2 chromosome, complete genome"
+},
+"580371": {
+"accession": "NZ_CP175934.1",
+"length": 2886544,
+"taxid": 314345,
+"title": "Mariprofundus ferrooxydans PV-1 chromosome, complete genome"
+},
+"588673": {
+"accession": "NZ_CP087164.1",
+"length": 5953270,
+"taxid": 2884022,
+"title": "Capillimicrobium parvum strain 0166_1 chromosome, complete genome"
+},
+"588674": {
+"accession": "NZ_CP066171.1",
+"length": 2112804,
+"taxid": 29539,
+"title": "Thermoleophilum album strain YS-3 chromosome, complete genome"
+},
+"622450": {
+"accession": "NZ_CP022752.1",
+"length": 5243930,
+"taxid": 414996,
+"title": "Actinopolyspora erythraea strain YIM 90600 chromosome, complete genome"
+},
+"622452": {
+"accession": "NZ_CP107930.1",
+"length": 5434400,
+"taxid": 2903564,
+"title": "Kineococcus sp. NBC_00420 chromosome, complete genome"
+},
+"641854": {
+"accession": "NZ_CP152277.1",
+"length": 2203299,
+"taxid": 3116653,
+"title": "Elusimicrobium posterum strain Dip510 chromosome, complete genome"
+},
+"649776": {
+"accession": "NZ_CP016757.1",
+"length": 3585187,
+"taxid": 1197717,
+"title": "Cloacibacillus porcorum strain CL-84 (T) chromosome, complete genome"
+},
+"666506": {
+"accession": "NZ_CP036425.1",
+"length": 4291168,
+"taxid": 2528020,
+"title": "Poriferisphaera corsica strain KS4 chromosome, complete genome"
+},
+"68295": {
+"accession": "NZ_CP116969.1",
+"length": 2928020,
+"taxid": 1517,
+"title": "Thermoanaerobacterium thermosaccharolyticum strain T2 chromosome, complete genome"
+},
+"68933": {
+"accession": "NZ_AP048907.1",
+"length": 2823024,
+"taxid": 2026184,
+"title": "MAG: Meiothermus luteus isolate pMAG_1st_NSGRN_Circle_006 chromosome, complete genome"
+},
+"69541": {
+"accession": "NZ_AP024355.1",
+"length": 4656376,
+"taxid": 2802975,
+"title": "Desulfuromonas versatilis strain NIT-T3 chromosome, complete genome"
+},
+"717963": {
+"accession": "NZ_CP065957.1",
+"length": 2254698,
+"taxid": 2795386,
+"title": "Methylacidiphilum caldifontis strain IT6 chromosome, complete genome"
+},
+"72273": {
+"accession": "NZ_CP133218.1",
+"length": 3612515,
+"taxid": 525917,
+"title": "Thiothrix lacustris strain MK1 chromosome, complete genome"
+},
+"72274": {
+"accession": "NZ_CP173614.1",
+"length": 6927963,
+"taxid": 2899822,
+"title": "Pseudomonas petroselini strain M14 chromosome, complete genome"
+},
+"742030": {
+"accession": "NZ_CP145335.1",
+"length": 4332356,
+"taxid": 3121288,
+"title": "Salinisphaera sp. SPP-AMP-43 chromosome, complete genome"
+},
+"766": {
+"accession": "NZ_CP094645.1",
+"length": 2468706,
+"taxid": 1359185,
+"title": "Orientia tsutsugamushi str. Karp chromosome, complete genome"
+},
+"768507": {
+"accession": "NZ_CP025096.1",
+"length": 8794837,
+"taxid": 2057025,
+"title": "Spirosoma pollinicola strain Ha7 chromosome, complete genome"
+},
+"768667": {
+"accession": "NZ_AP019377.1",
+"length": 5541392,
+"taxid": 2045280,
+"title": "Thermogemmatispora argillosa strain A3-2 chromosome, complete genome"
+},
+"795748": {
+"accession": "NZ_AP026678.1",
+"length": 3566706,
+"taxid": 2651167,
+"title": "MAG: Ignavibacterium sp. isolate KatS3mg037 chromosome, complete genome"
+},
+"80840": {
+"accession": "NZ_CP118775.1",
+"length": 6944081,
+"taxid": 180282,
+"title": "Delftia tsuruhatensis strain ULwDis3 chromosome, complete genome"
+},
+"84993": {
+"accession": "NZ_CP050948.1",
+"length": 5138143,
+"taxid": 2722752,
+"title": "Iamia sp. SCSIO 61187 chromosome, complete genome"
+},
+"84996": {
+"accession": "NZ_CP045119.1",
+"length": 4378772,
+"taxid": 2653851,
+"title": "Rubrobacter tropicus strain SCSIO 52909 chromosome, complete genome"
+},
+"84999": {
+"accession": "NZ_CP012069.2",
+"length": 3213585,
+"taxid": 712411,
+"title": "Olsenella sp. oral taxon 807 strain F0089 chromosome, complete genome"
+},
+"85004": {
+"accession": "NZ_CP062939.1",
+"length": 2822354,
+"taxid": 77635,
+"title": "Bifidobacterium subtile strain KCTC 3272 chromosome, complete genome"
+},
+"85006": {
+"accession": "NZ_AP036053.1",
+"length": 4404373,
+"taxid": 2831001,
+"title": "Arthrobacter sp. NicSoilC12 chromosome, complete genome"
+},
+"85007": {
+"accession": "NZ_CP109527.1",
+"length": 7450637,
+"taxid": 53431,
+"title": "Nocardia salmonicida strain NBC_01413 chromosome, complete genome"
+},
+"85008": {
+"accession": "NZ_AP029195.1",
+"length": 12393039,
+"taxid": 47849,
+"title": "Dactylosporangium thailandense strain JCM 3084 chromosome, complete genome"
+},
+"85009": {
+"accession": "NZ_CP190129.1",
+"length": 8737199,
+"taxid": 3419765,
+"title": "Kribbella polygonati strain GL6 chromosome, complete genome"
+},
+"85010": {
+"accession": "NZ_CP144375.1",
+"length": 11681521,
+"taxid": 1045776,
+"title": "Kutzneria buriramensis strain DSM 45791 chromosome, complete genome"
+},
+"85011": {
+"accession": "NZ_CP109531.1",
+"length": 11619802,
+"taxid": 1923,
+"title": "Streptomyces phaeochromogenes strain NBC_01409 chromosome, complete genome"
+},
+"85012": {
+"accession": "NZ_CP184335.1",
+"length": 11213491,
+"taxid": 1676613,
+"title": "Actinomadura sp. ATCC 39365 chromosome, complete genome"
+},
+"85013": {
+"accession": "NZ_CP079862.1",
+"length": 7541222,
+"taxid": 1858,
+"title": "Frankia sp. ArI3 chromosome, complete genome"
+},
+"85014": {
+"accession": "NZ_AP029217.1",
+"length": 5494315,
+"taxid": 543887,
+"title": "Glycomyces mayteni strain JCM 16217 chromosome, complete genome"
+},
+"908621": {
+"accession": "NZ_CP031165.1",
+"length": 5799875,
+"taxid": 1608957,
+"title": "Euzebya pacifica strain DY32-46 chromosome, complete genome"
+},
+"909929": {
+"accession": "NZ_CP156926.1",
+"length": 6496238,
+"taxid": 204936,
+"title": "Sporomusa aerivorans strain DSM 13326 chromosome, complete genome"
+},
+"91347": {
+"accession": "NZ_CP152069.1",
+"length": 5887222,
+"taxid": 2577432,
+"title": "Salmonella enterica subsp. diarizonae serovar 58:r:z53 strain 28N chromosome, complete genome"
+}
+}
